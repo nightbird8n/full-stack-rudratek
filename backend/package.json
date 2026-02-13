@@ -1,0 +1,15 @@
+{
+  "name": "project-tracking-backend",
+  "version": "1.0.0",
+  "description": "Project Tracking System API",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5"
+  }
+}
